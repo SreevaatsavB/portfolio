@@ -34,6 +34,7 @@ Around March 2026 I started reading seriously about robot policy learning, and s
 | component | details |
 |---|---|
 | robot | Fairino FR5, 6-DOF collaborative arm |
+| gripper | DH-Robotics AG-160-95, two-finger adaptive electric gripper |
 | cameras | Intel RealSense D405 on the wrist, plus a fixed scene camera; 640×480, letterboxed to 224×224 for training |
 | control rate | 30 Hz when running a policy; 125 Hz servo loop during teleoperation |
 | action | 6 joint angles in degrees, plus gripper (0 = open, 1 = closed) |
